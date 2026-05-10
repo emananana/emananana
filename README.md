@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hello World! 🌎 I am Eman! 🦎
 
-<!--
-**emananana/emananana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# M.S. Computer Science student at UT Dallas (woosh ☄️).
 
-Here are some ideas to get you started:
+# Currently interested in:
+# - computer vision + human behavior analysis
+# - agentic AI systems
+# - interactive web experiences
+# - computational simulations
+# - creative technology & digital storytelling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# I like building projects that sit somewhere between engineering, creativity, and exploration. 🛰️🤖🌌
+
